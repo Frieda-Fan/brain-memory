@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brain-Memory</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand-mark" href="#home" aria-label="Brain-Memory 首页">
+        <span>BM</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#home" data-route="home">首页</a>
+        <div class="nav-group">
+          <a href="#album" data-route="album" data-album-tab="album">记忆相册</a>
+          <div class="nav-submenu" aria-label="记忆相册子菜单">
+            <a href="#album" data-route="album" data-album-tab="album">记忆相册</a>
+            <a href="#album" data-route="album" data-album-tab="timeline">人生时间线</a>
+          </div>
+        </div>
+        <a href="#chat" data-route="chat">记忆对话</a>
+        <a href="#memorial" data-route="memorial">纪念碑</a>
+        <a href="#creation" data-route="creation">创作中心</a>
+        <a href="#community" data-route="community">社区</a>
+      </nav>
+    </aside>
+
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Personal Memory Space</p>
+          <h1>Brain-Memory</h1>
+        </div>
+        <div class="user-block" aria-label="当前用户">
+          <span class="user-name">Mira Chen</span>
+          <span class="avatar">MC</span>
+        </div>
+      </header>
+      <section id="app" class="page" aria-live="polite"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
